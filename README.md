@@ -363,7 +363,7 @@ Aspiring Data Analyst passionate about:
 
 ### Connect With Me
 
-- LinkedIn: [Add Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/bimal-khanal-bk7/
 - GitHub: [Add Your GitHub URL]
 
 ---
